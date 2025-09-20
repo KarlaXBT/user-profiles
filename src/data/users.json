@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Alice",
+    "age": 25,
+    "hobby": "Reading",
+    "email": "alice@email.com",
+    "city": "London"
+  },
+  {
+    "name": "Bob",
+    "age": 30,
+    "hobby": "Hiking",
+    "email": "bob@email.com",
+    "city": "Paris"
+  },
+  {
+    "name": "Jordan",
+    "age": 28,
+    "hobby": "Gaming",
+    "email": "jordan@email.com",
+    "city": "Berlin"
+  },
+  {
+    "name": "Anna",
+    "age": 22,
+    "hobby": "Painting",
+    "email": "anna@email.com",
+    "city": "Rome"
+  },
+  {
+    "name": "Mark",
+    "age": 35,
+    "hobby": "Cycling",
+    "email": "mark@email.com",
+    "city": "Madrid"
+  },
+  {
+    "name": "Jakob",
+    "age": 36,
+    "hobby": "Smoking",
+    "email": "mark@email.com",
+    "city": "Põlva"
+  }
+]
